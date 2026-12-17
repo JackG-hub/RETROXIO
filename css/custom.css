@@ -1,0 +1,44 @@
+/*Custom CSS*/
+
+
+/*Complete Page Body Customisation*/
+html, body {
+background-color:rgb(194, 217, 236);
+}
+
+
+.navbar-custom {
+    background-color: rgb(28, 61, 224);
+    font-family: 'Comic Sans MS';
+    color: white;
+  
+}
+
+/*Hero Image*/
+
+.hero-image{
+    background-image: url("../images/bouncy-castle-hero.png");
+    height: 50vh;/* half away up the screen height*/
+    background-position: center; /* centre hte image*/
+    background-repeat: no-repeat; /* flls the image into the hero*/
+    background-size: cover; /*fills the image into the hero*/
+}
+
+.hero-text{
+    font-family:'Comic Sans MS';
+    color: white;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.container.custom-spacing{
+
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+
+}
+
+.card-img-loc{
+    height: 250px;
+    object-fit: cover;
+}
